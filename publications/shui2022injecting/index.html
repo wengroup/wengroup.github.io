@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Injecting domain knowledge from empirical interatomic potentials to neural networks for predicting material properties</title>
+  <link rel="canonical" href="https://wengroup.github.io/publications/shui2022injecting/">
+  <meta name="citation_title" content="Injecting domain knowledge from empirical interatomic potentials to neural networks for predicting material properties">
+  <meta name="citation_author" content="Mingjian Wen  Ilia A. Nikiforov  Ellad B. Tadmor Zeren Shui">
+  <meta name="citation_author" content="George Karypis">
+  <meta name="citation_publication_date" content="2022">
+  <meta name="citation_conference_title" content="Advances in Neural Information Processing Systems 35">
+  <meta name="citation_firstpage" content="14839">
+  <meta name="citation_lastpage" content="14851">
+  <meta name="citation_doi" content="10.52202/068431-1079">
+  <meta name="citation_pdf_url" content="https://wengroup.github.io/publications/shui2022injecting/202211-pretraining_gnn-Shui-NeurIPS.pdf">
+  <style>
+    body { font: 1rem/1.6 system-ui, sans-serif; max-width: 48rem; margin: 2rem auto; padding: 0 1rem; }
+    h1 { line-height: 1.2; }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <h1>Injecting domain knowledge from empirical interatomic potentials to neural networks for predicting material properties</h1>
+      <p>Mingjian Wen  Ilia A. Nikiforov  Ellad B. Tadmor Zeren Shui, George Karypis</p>
+      <p><cite>Advances in Neural Information Processing Systems 35</cite> 14839-14851 (2022)</p>
+      <h2>Abstract</h2>
+      <p>For decades, atomistic modeling has played a crucial role in predicting the behavior of materials in numerous fields ranging from nanotechnology to drug discovery. The most accurate methods in this domain are rooted in first-principles quantum mechanical calculations such as density functional theory (DFT). Because these methods have remained computationally prohibitive, practitioners have traditionally focused on defining physically motivated closed-form expressions known as empirical interatomic potentials (EIPs) that approximately model the interactions between atoms in materials. In recent years, neural network (NN)-based potentials trained on quantum mechanical (DFT-labeled) data have emerged as a more accurate alternative to conventional EIPs. However, the generalizability of these models relies heavily on the amount of labeled training data, which is often still insufficient to generate models suitable for general-purpose applications. In this paper, we propose two generic strategies that take advantage of unlabeled training instances to inject domain knowledge from conventional EIPs to NNs in order to increase their generalizability. The first strategy, based on weakly supervised learning, trains an auxiliary classifier on EIPs and selects the best-performing EIP to generate energies to supplement the ground-truth DFT energies in training the NN. The second strategy, based on transfer learning, first pretrains the NN on a large set of easily obtainable EIP energies, and then fine-tunes it on ground-truth DFT energies. Experimental results on three benchmark datasets demonstrate that the first strategy improves baseline NN performance by 5% to 51% while the second improves baseline performance by up to 55%. Combining them further boosts performance.</p>
+      <p><a href="./202211-pretraining_gnn-Shui-NeurIPS.pdf">Full text (PDF)</a> · <a href="https://doi.org/10.52202/068431-1079">Publisher</a></p>
+    </article>
+    <p><a href="/publications/">Wen Group publications</a></p>
+  </main>
+</body>
+</html>

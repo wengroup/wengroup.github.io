@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BonDNet: a graph neural network for the prediction of bond dissociation energies for charged molecules</title>
+  <link rel="canonical" href="https://wengroup.github.io/publications/wen2021bondnet/">
+  <meta name="citation_title" content="BonDNet: a graph neural network for the prediction of bond dissociation energies for charged molecules">
+  <meta name="citation_author" content="Evan W.C. Spotte-Smith  Shyam Dwaraknath Mingjian Wen">
+  <meta name="citation_author" content="Kristin A. Persson">
+  <meta name="citation_publication_date" content="2021">
+  <meta name="citation_journal_title" content="Chemical Science">
+  <meta name="citation_volume" content="12">
+  <meta name="citation_issue" content="5">
+  <meta name="citation_firstpage" content="1858">
+  <meta name="citation_lastpage" content="1868">
+  <meta name="citation_doi" content="10.1039/d0sc05251e">
+  <meta name="citation_pdf_url" content="https://wengroup.github.io/publications/wen2021bondnet/202012-BonDNet-Wen-ChemSci.pdf">
+  <style>
+    body { font: 1rem/1.6 system-ui, sans-serif; max-width: 48rem; margin: 2rem auto; padding: 0 1rem; }
+    h1 { line-height: 1.2; }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <h1>BonDNet: a graph neural network for the prediction of bond dissociation energies for charged molecules</h1>
+      <p>Evan W.C. Spotte-Smith  Shyam Dwaraknath Mingjian Wen, Kristin A. Persson</p>
+      <p><cite>Chemical Science</cite> 12, 1858-1868 (2021)</p>
+      <h2>Abstract</h2>
+      <p>A broad collection of technologies, including e.g. drug metabolism, biofuel combustion, photochemical decontamination of water, and interfacial passivation in energy production/storage systems rely on chemical processes that involve bond-breaking molecular reactions. In this context, a fundamental thermodynamic property of interest is the bond dissociation energy (BDE) which measures the strength of a chemical bond. Fast and accurate prediction of BDEs for arbitrary molecules would lay the groundwork for data-driven projections of complex reaction cascades and hence a deeper understanding of these critical chemical processes and, ultimately, how to reverse design them. In this paper, we propose a chemically inspired graph neural network machine learning model, BonDNet, for the rapid and accurate prediction of BDEs. BonDNet maps the difference between the molecular representations of the reactants and products to the reaction BDE. Because of the use of this difference representation and the introduction of global features, including molecular charge, it is the first machine learning model capable of predicting both homolytic and heterolytic BDEs for molecules of any charge. To test the model, we have constructed a dataset of both homolytic and heterolytic BDEs for neutral and charged (−1 and +1) molecules. BonDNet achieves a mean absolute error (MAE) of 0.022 eV for unseen test data, significantly below chemical accuracy (0.043 eV). Besides the ability to handle complex bond dissociation reactions that no previous model could consider, BonDNet distinguishes itself even in only predicting homolytic BDEs for neutral molecules; it achieves an MAE of 0.020 eV on the PubChem BDE dataset, a 20% improvement over the previous best performing model. We gain additional insight into the model's predictions by analyzing the patterns in the features representing the molecules and the bond dissociation reactions, which are qualitatively consistent with chemical rules and intuition. BonDNet is just one application of our general approach to representing and learning chemical reactivity, and it could be easily extended to the prediction of other reaction properties in the future.</p>
+      <p><a href="./202012-BonDNet-Wen-ChemSci.pdf">Full text (PDF)</a> · <a href="https://doi.org/10.1039/d0sc05251e">Publisher</a></p>
+    </article>
+    <p><a href="/publications/">Wen Group publications</a></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Improving machine learning performance on small chemical reaction data with unsupervised contrastive pretraining</title>
+  <link rel="canonical" href="https://wengroup.github.io/publications/wen2022improving/">
+  <meta name="citation_title" content="Improving machine learning performance on small chemical reaction data with unsupervised contrastive pretraining">
+  <meta name="citation_author" content="Xiaowei Xie  Shyam Dwaraknath Mingjian Wen">
+  <meta name="citation_author" content="Kristin A. Persson">
+  <meta name="citation_publication_date" content="2022">
+  <meta name="citation_journal_title" content="Chemical Science">
+  <meta name="citation_volume" content="13">
+  <meta name="citation_issue" content="5">
+  <meta name="citation_firstpage" content="1446">
+  <meta name="citation_lastpage" content="1458">
+  <meta name="citation_doi" content="10.1039/d1sc06515g">
+  <meta name="citation_pdf_url" content="https://wengroup.github.io/publications/wen2022improving/202201-RxnRep-Wen-ChemSci.pdf">
+  <style>
+    body { font: 1rem/1.6 system-ui, sans-serif; max-width: 48rem; margin: 2rem auto; padding: 0 1rem; }
+    h1 { line-height: 1.2; }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <h1>Improving machine learning performance on small chemical reaction data with unsupervised contrastive pretraining</h1>
+      <p>Xiaowei Xie  Shyam Dwaraknath Mingjian Wen, Kristin A. Persson</p>
+      <p><cite>Chemical Science</cite> 13, 1446-1458 (2022)</p>
+      <h2>Abstract</h2>
+      <p>Machine learning (ML) methods have great potential to transform chemical discovery by accelerating the exploration of chemical space and drawing scientific insights from data. However, modern chemical reaction ML models, such as those based on graph neural networks (GNNs), must be trained on a large amount of labelled data in order to avoid overfitting the data and thus possessing low accuracy and transferability. In this work, we propose a strategy to leverage unlabelled data to learn accurate ML models for small labelled chemical reaction data. We focus on an old and prominent problem— classifying reactions into distinct families—and build a GNN model for this task. We first pretrain the model on unlabelled reaction data using unsupervised contrastive learning and then fine-tune it on a small number of labelled reactions. The contrastive pretraining learns by making the representations of two augmented versions of a reaction similar to each other but distinct from other reactions. We propose chemically consistent reaction augmentation methods that protect the reaction center and find they are the key for the model to extract relevant information from unlabelled data to aid the reaction classification task. The transfer learned model outperforms a supervised model trained from scratch by a large margin. Further, it consistently performs better than models based on traditional rule-driven reaction fingerprints, which have long been the default choice for small datasets, as well as those based Received 22nd November 2021 Accepted 9th January 2022 DOI: 10.1039/d1sc06515g rsc.li/chemical-science on reaction fingerprints derived from masked language modelling. In addition to reaction classification, the effectiveness of the strategy is tested on regression datasets; the learned GNN-based reaction fingerprints can also be used to navigate the chemical reaction space, which we demonstrate by querying for similar reactions. The strategy can be readily applied to other predictive reaction problems to uncover the power of unlabelled data for learning better models with a limited supply of labels.</p>
+      <p><a href="./202201-RxnRep-Wen-ChemSci.pdf">Full text (PDF)</a> · <a href="https://doi.org/10.1039/d1sc06515g">Publisher</a></p>
+    </article>
+    <p><a href="/publications/">Wen Group publications</a></p>
+  </main>
+</body>
+</html>
