@@ -6,7 +6,9 @@
   <title>Comparative study of ensemble-based uncertainty quantification methods for neural network interatomic potentials</title>
   <link rel="canonical" href="https://wengroup.github.io/publications/kurniawan2026comparative/">
   <meta name="citation_title" content="Comparative study of ensemble-based uncertainty quantification methods for neural network interatomic potentials">
-  <meta name="citation_author" content="Ellad B. Tadmor Yonatan Kurniawan">
+  <meta name="citation_author" content="Yonatan Kurniawan">
+  <meta name="citation_author" content="Mingjian Wen">
+  <meta name="citation_author" content="Ellad B. Tadmor">
   <meta name="citation_author" content="Mark K. Transtrum">
   <meta name="citation_publication_date" content="2026">
   <meta name="citation_journal_title" content="Machine Learning: Science and Technology">
@@ -24,7 +26,7 @@
   <main>
     <article>
       <h1>Comparative study of ensemble-based uncertainty quantification methods for neural network interatomic potentials</h1>
-      <p>Ellad B. Tadmor Yonatan Kurniawan, Mark K. Transtrum</p>
+      <p>Yonatan Kurniawan, Mingjian Wen, Ellad B. Tadmor, Mark K. Transtrum</p>
       <p><cite>Machine Learning: Science and Technology</cite> 7, 055018 (2026)</p>
       <h2>Abstract</h2>
       <p>Machine learning interatomic potentials (MLIPs) enable atomistic simulations with near first-principles accuracy at substantially reduced computational cost, making them powerful tools for large-scale materials modeling. The accuracy of MLIPs is typically validated on a held-out dataset of ab initio energies and atomic forces. However, accuracy on these small-scale properties does not guarantee reliability for emergent, system-level behavior—precisely the regime where atomistic simulations are most needed, but for which direct validation is often computationally prohibitive. As a practical heuristic, predictive precision—quantified as inverse uncertainty—is commonly used as a proxy for accuracy, but its reliability remains poorly understood, particularly for system-level predictions. In this work, we systematically assess the relationship between predictive precision and accuracy in both in-distribution (ID) and out-of-distribution (OOD) regimes, focusing on ensemble-based uncertainty quantification (UQ) methods for neural network potentials, including bootstrap, dropout, random initialization, and snapshot ensembles. We use held-out cross-validation for ID assessment and calculate cold curve energies and phonon dispersion relations for OOD testing. These evaluations are performed across various carbon allotropes as representative test systems. We find that uncertainty estimates can behave counterintuitively in OOD settings, often plateauing or even decreasing as predictive errors grow. These results highlight fundamental limitations of current UQ approaches and underscore the need for caution when using predictive precision as a stand-in for accuracy in large-scale, extrapolative applications.</p>

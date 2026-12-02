@@ -6,7 +6,12 @@
   <title>Fine-tuning language models on multiple datasets for citation intention classification</title>
   <link rel="canonical" href="https://wengroup.github.io/publications/shui2024fine/">
   <meta name="citation_title" content="Fine-tuning language models on multiple datasets for citation intention classification">
-  <meta name="citation_author" content="Daniel S. Karls  Mingjian Wen  Saurav Manchanda  Ellad B. Tadmor Zeren Shui">
+  <meta name="citation_author" content="Zeren Shui">
+  <meta name="citation_author" content="Petros Karypis">
+  <meta name="citation_author" content="Daniel S. Karls">
+  <meta name="citation_author" content="Mingjian Wen">
+  <meta name="citation_author" content="Saurav Manchanda">
+  <meta name="citation_author" content="Ellad B. Tadmor">
   <meta name="citation_author" content="George Karypis">
   <meta name="citation_publication_date" content="2024">
   <meta name="citation_conference_title" content="Findings of the Association for Computational Linguistics: EMNLP 2024">
@@ -23,7 +28,7 @@
   <main>
     <article>
       <h1>Fine-tuning language models on multiple datasets for citation intention classification</h1>
-      <p>Daniel S. Karls  Mingjian Wen  Saurav Manchanda  Ellad B. Tadmor Zeren Shui, George Karypis</p>
+      <p>Zeren Shui, Petros Karypis, Daniel S. Karls, Mingjian Wen, Saurav Manchanda, Ellad B. Tadmor, George Karypis</p>
       <p><cite>Findings of the Association for Computational Linguistics: EMNLP 2024</cite> 16718-16732 (2024)</p>
       <h2>Abstract</h2>
       <p>Citation intention Classification (CIC) tools classify citations by their intention (e.g., background, motivation) and assist readers in evaluating the contribution of scientific literature. Prior research has shown that pretrained language models (PLMs) such as SciBERT can achieve state-of-the-art performance on CIC benchmarks. PLMs are trained via self-supervision tasks on a large corpus of general text and can quickly adapt to CIC tasks via moderate fine-tuning on the corresponding dataset. Despite their advantages, PLMs can easily overfit small datasets during fine-tuning. In this paper, we propose a multi-task learning (MTL) framework that jointly fine-tunes PLMs on a dataset of primary interest together with multiple auxiliary CIC datasets to take advantage of additional supervision signals. We develop a data-driven task relation learning (TRL) method that controls the contribution of auxiliary datasets to avoid negative transfer and expensive hyper-parameter tuning. We conduct experiments on three CIC datasets and show that fine-tuning with additional datasets can improve the PLMs’ generalization performance on the primary dataset. PLMs fine-tuned with our proposed framework outperform the current state-of-the-art models by 7% to 11% on small datasets while performing competitively with the best-performing model on the largest benchmark dataset.</p>

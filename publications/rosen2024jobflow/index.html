@@ -6,7 +6,19 @@
   <title>Jobflow: Computational workflows made simple</title>
   <link rel="canonical" href="https://wengroup.github.io/publications/rosen2024jobflow/">
   <meta name="citation_title" content="Jobflow: Computational workflows made simple">
-  <meta name="citation_author" content="Janine George  Janosh Riebesell  Hrushikesh Sahasrabuddhe  Jimmy-Xuan Shen  Mingjian Wen  Matthew L. Evans  Guido Petretto  David Waroquiers  Gian-Marco Rignanese  Kristin A. Persson  Anubhav Jain Andrew S. Rosen">
+  <meta name="citation_author" content="Andrew S. Rosen">
+  <meta name="citation_author" content="Max Gallant">
+  <meta name="citation_author" content="Janine George">
+  <meta name="citation_author" content="Janosh Riebesell">
+  <meta name="citation_author" content="Hrushikesh Sahasrabuddhe">
+  <meta name="citation_author" content="Jimmy-Xuan Shen">
+  <meta name="citation_author" content="Mingjian Wen">
+  <meta name="citation_author" content="Matthew L. Evans">
+  <meta name="citation_author" content="Guido Petretto">
+  <meta name="citation_author" content="David Waroquiers">
+  <meta name="citation_author" content="Gian-Marco Rignanese">
+  <meta name="citation_author" content="Kristin A. Persson">
+  <meta name="citation_author" content="Anubhav Jain">
   <meta name="citation_author" content="Alex M. Ganose">
   <meta name="citation_publication_date" content="2024">
   <meta name="citation_journal_title" content="Journal of Open Source Software">
@@ -24,7 +36,7 @@
   <main>
     <article>
       <h1>Jobflow: Computational workflows made simple</h1>
-      <p>Janine George  Janosh Riebesell  Hrushikesh Sahasrabuddhe  Jimmy-Xuan Shen  Mingjian Wen  Matthew L. Evans  Guido Petretto  David Waroquiers  Gian-Marco Rignanese  Kristin A. Persson  Anubhav Jain Andrew S. Rosen, Alex M. Ganose</p>
+      <p>Andrew S. Rosen, Max Gallant, Janine George, Janosh Riebesell, Hrushikesh Sahasrabuddhe, Jimmy-Xuan Shen, Mingjian Wen, Matthew L. Evans, Guido Petretto, David Waroquiers, Gian-Marco Rignanese, Kristin A. Persson, Anubhav Jain, Alex M. Ganose</p>
       <p><cite>Journal of Open Source Software</cite> 9, 5995 (2024)</p>
       <h2>Abstract</h2>
       <p>We present Jobflow, a domain-agnostic Python package for writing computational workflows tailored for high-throughput computing applications. With its simple decorator-based approach, functions and class methods can be transformed into compute jobs that can be stitched together into complex workflows. Jobflow fully supports dynamic workflows where the full acyclic graph of compute jobs is not known until runtime, such as compute jobs that launch other jobs based on the results of previous steps in the workflow. The results of all Jobflow compute jobs can be easily stored in a variety of filesystem- and cloud-based databases without the data storage process being part of the underlying workflow logic itself. Jobflow has been intentionally designed to be fully independent of the choice of workflow manager used to dispatch the calculations on remote computing resources. At the time of writing, Jobflow workflows can be executed either locally or across distributed compute environments via an adapter to the FireWorks package, and Jobflow fully supports the integration of additional workflow execution adapters in the future.</p>
